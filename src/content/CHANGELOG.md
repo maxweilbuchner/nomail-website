@@ -11,6 +11,15 @@ welcome as history here and stripped from everything users see.
 
 ## Unreleased
 
+## 0.13.0 — 2026-11-28
+
+- Ask AI keeps your chats. The new history button in the pane lists past chats
+  for the mailbox, to reopen and continue or to delete. (#744)
+
+- Ask AI answers questions about your mail, such as "what is unread?", and
+  shows the answer as formatted text with lists and bold instead of one grey
+  paragraph of raw Markdown. (#742)
+
 ## 0.12.0 — 2026-11-28
 
 - Ask AI now checks who a request's mail is from before it plans, so "archive
