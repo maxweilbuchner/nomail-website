@@ -11,6 +11,44 @@ welcome as history here and stripped from everything users see.
 
 ## Unreleased
 
+## 0.13.1 — 2026-12-02
+
+- Ask AI's note under a plan now says what the plan will do ("Will archive…")
+  instead of describing it as already done before you press Apply. (#763)
+
+- Reply suggestions, summaries and drafts come back faster on Anthropic's
+  newer models: NoMail now asks the model to skip its extended thinking for
+  these short tasks. Ask AI keeps thinking. (#762)
+
+- Deleting the open Ask AI chat while it is still planning a request now
+  keeps it deleted, instead of letting it reappear in the history. (#754)
+
+- The example requests in an empty Ask AI pane now look like what they are:
+  buttons that put the request in the field for you to edit. (#750)
+
+- Ask AI works with VoiceOver: while you stay in the request field, it reads
+  out that it is planning, then the plan or the answer, then the result of
+  Apply and Undo. (#749)
+
+- Microsoft accounts now catch up the Unsubscribe button and newsletter
+  grouping on mail that was already in the app before 0.12, in the background
+  over the next syncs. (#752)
+
+- Secondary text, hints and timestamps are darker in light mode and lighter in
+  dark mode, and the blue of buttons and links is a shade deeper. All text now
+  meets the WCAG AA contrast minimum. (#748)
+
+- Undo in an older Ask AI chat no longer says **Undone** when the changes can
+  no longer be taken back. It says so instead, because AI activity keeps only
+  the latest 100 runs. (#751)
+
+- While catching up older newsletter mail in the background, NoMail now waits
+  as long as your mail server asks when it is told to slow down, instead of
+  trying again on the next sync. (#753)
+
+- After an update, or after installing over an existing copy, NoMail now shows
+  its current icon in the Dock and Finder instead of the old letter-N tile. (#746)
+
 ## 0.13.0 — 2026-11-28
 
 - Ask AI keeps your chats. The new history button in the pane lists past chats
