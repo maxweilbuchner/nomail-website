@@ -11,6 +11,68 @@ welcome as history here and stripped from everything users see.
 
 ## Unreleased
 
+## 0.14.0 — 2026-12-04
+
+- **Settings** opens in its own window, so the mailbox stays in view: changes
+  to density, layout, dividers or theme show in your mail as you make them.
+  `⌘,` brings the window forward if it is already open, and it reopens on the
+  pane you last used. (#776)
+
+- New **Mailbox** and **Message** menus in the menu bar carry every mail
+  command, from Reply and Archive to Go to Inbox and Ask AI, with ⌘ shortcuts
+  shown beside them; a command with nothing to act on stays listed, dimmed.
+  **Download (.eml)** and **Print…** join the command menu too, and release
+  builds no longer show Reload and the developer tools in the View menu. (#774)
+
+- **Help › Send NoMail Feedback…** opens the feedback window from the menu
+  bar, so feedback is reachable even when a narrow window hides the top
+  bar's Feedback button. (#777)
+
+- With **Increase Contrast** turned on in macOS, NoMail's borders and
+  tertiary text get stronger, so pane edges and card outlines stay
+  visible. (#778)
+
+- The sidebar marks a view's notifications only where you changed them: a
+  muted bell on a view that normally notifies, a bell on one you turned on.
+  Sent, Spam, Trash and the other views muted out of the box no longer each
+  carry a bell. Click the marker to go back to the default. (#770)
+
+- On/off settings are now switches, like the rest of macOS, instead of a
+  two-part On | Off control. (#775)
+
+- On a narrow window with Ask AI open, an open conversation gets the whole
+  mailbox column: the classic layout shows the list or the conversation, and
+  the default layout's reader covers the list instead of leaving a sliver. (#767)
+
+- On a narrow window with Ask AI open, the top bar keeps the view's name and no
+  longer runs under the Ask AI sidebar: the sync status, Refresh and the
+  Feedback label make room first. (#766)
+
+- The top bar no longer shows the centred "Commands ⌘K" hint, which leaves
+  more room for the view's name. The command menu still opens with `⌘K`. (#781)
+
+- With remote images blocked, an image's description now stands in for it
+  without the browser's broken-image icon beside it. Show images brings the
+  real image back. (#780)
+
+- The mute and unhide markers on sidebar views are now 20-point targets
+  instead of 16, so they're easier to hit. (#769)
+
+- Signing out is no longer a one-click icon beside Settings: remove an
+  account from **Settings › Accounts**, where it asks before clearing the
+  account's local mail. (#771)
+
+- The `⌘↵` hint beside Send in compose is plain text again, so it no
+  longer looks like a third button. (#772)
+
+- Adding another account no longer repeats the first-launch tagline. (#773)
+
+- Changing a draft's From account no longer sometimes locks the composer with
+  "This draft was sent". (#786)
+
+- After a file is dropped on the window, `mailto:` links and NoMail links open
+  right away again instead of waiting for the next restart. (#789)
+
 ## 0.13.1 — 2026-12-02
 
 - Ask AI's note under a plan now says what the plan will do ("Will archive…")
