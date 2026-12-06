@@ -11,6 +11,40 @@ welcome as history here and stripped from everything users see.
 
 ## Unreleased
 
+## 0.15.0 — 2026-12-06
+
+- **Workflow labels** such as Waiting or Action, whose use depends on what you
+  do with the mail rather than what it says, are now only suggested when
+  NoMail has a good record for them, and Settings › AI says why. (#800)
+- **Why this label:** suggestions and "Right label?" questions in AI activity
+  have a **Why** that names up to three of your conversations the label was
+  picked from, each opening its thread. (#797)
+- **Right label?** Now and then NoMail asks about a label it applied on its own,
+  in AI activity › To review. Answering **Right** or **Wrong** keeps its
+  auto-labelling honest, and after ten answers label health shows how many it
+  got right. (#796)
+- **Remote images** allowed for one sender under a shared suffix such as
+  `ac.at`, `gv.at` or `co.kr` now load only for that sender's own domain, not
+  for every institution under the suffix. Senders allowed before may need
+  allowing again. (#801)
+- **Auto-labelling** now learns from the mail you leave unlabelled, so it stops
+  putting labels on mail you would not have filed. A label it applied that you
+  simply left in place no longer counts as a confirmation. After the update your
+  labels are learned once more; until a label has earned it again, it is
+  suggested rather than applied. (#792)
+- **AI activity** lists every label suggestion waiting for an answer under
+  **To review**, so you can work through them in one place: Accept or Dismiss,
+  or press `Y` / `N` on a row. Settings › AI shows how many each label has
+  waiting. (#793)
+- **Ask AI** and **AI rules** can mark mail read, alone or with another
+  action ("mark read and archive receipts"). Undo marks it unread again. (#794)
+- **Set up your inbox**: the label helper continues into a layout step that
+  puts each label's mail in an Inbox section, out of the Inbox, or leaves it
+  labeled, with an optional rule such as **Mark read and archive**. Start it from
+  the offer banner, ⌘K "Set up inbox…", the Mailbox menu or Settings › Labels.
+  (#794) It ends by letting you check a few label suggestions and summing up what
+  it set up. (#795)
+
 ## 0.14.0 — 2026-12-04
 
 - **Settings** opens in its own window, so the mailbox stays in view: changes
