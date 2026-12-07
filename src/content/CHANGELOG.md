@@ -11,6 +11,11 @@ welcome as history here and stripped from everything users see.
 
 ## Unreleased
 
+## 0.15.2 — 2026-12-07
+
+- The Dock now shows the new app icon after an update. When an update changes
+  the icon, the Dock restarts once on first launch, a brief flicker. (#817)
+
 ## 0.15.1 — 2026-12-07
 
 - **New app icon:** an envelope struck through with one blue line, the name
