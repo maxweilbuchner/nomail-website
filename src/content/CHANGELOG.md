@@ -11,6 +11,12 @@ welcome as history here and stripped from everything users see.
 
 ## Unreleased
 
+## 0.15.1 — 2026-12-07
+
+- **New app icon:** an envelope struck through with one blue line, the name
+  drawn as a picture. It replaces the blue envelope in the Dock, Finder and on
+  the welcome screen. (#815)
+
 ## 0.15.0 — 2026-12-06
 
 - **Workflow labels** such as Waiting or Action, whose use depends on what you
